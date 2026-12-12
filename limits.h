@@ -1,0 +1,8 @@
+#ifndef LIMITS_H
+#define LIMITS_H
+
+#define FOOD_LIMIT 5000.0
+#define TRANSPORT_LIMIT 1500.0
+#define ENTERTAINMENT_LIMIT 1000.0
+
+#endif
